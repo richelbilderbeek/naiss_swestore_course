@@ -1,5 +1,7 @@
 # Swestore course
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/naiss_swestore_course/).
+
 ```text
 This repository is part of UPPMAX
 until [some organisation] has its own GitHub account.
